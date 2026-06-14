@@ -1,0 +1,24 @@
+{
+  "platform": "douyin-mini-game",
+  "finalName": "轻游闯关引擎",
+  "softwareFullName": "轻游闯关引擎软件 V1.0",
+  "softwareShortName": "轻游闯关引擎",
+  "version": "V1.0",
+  "category": "休闲益智 / 超休闲",
+  "tag": "其他",
+  "keywords": [
+    "Cocos",
+    "框架",
+    "闯关",
+    "休闲",
+    "工具"
+  ],
+  "intro": "基于 Cocos Creator 的轻量闯关游戏框架。",
+  "detail": "《轻游闯关引擎》是基于 Cocos Creator 的轻量游戏框架项目，提供场景管理、资源加载、界面管理、事件分发和数据存储等通用能力，可用于构建休闲闯关、益智解谜和动作挑战等多种玩法。",
+  "icon": "抖音上架材料/icon-600.png",
+  "status": "暂不建议直接提交",
+  "risk": "该目录是框架库，不是完整可玩的小游戏。建议先基于框架做成独立游戏产品，再申请小游戏。",
+  "appId": "",
+  "auditTicket": "",
+  "auditResult": ""
+}

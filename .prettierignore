@@ -1,0 +1,6 @@
+/test/*.js
+/dist/**/*
+!/dist/fy*.d.ts
+/types/creator.d.ts
+/coverage/
+
